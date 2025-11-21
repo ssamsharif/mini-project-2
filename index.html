@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Explorer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1 class="page-title">Course Explorer</h1>
+
+<section class="panel">
+  <h2 class="section-title">Load Courses (JSON)</h2>
+  <input id="fileInput" type="file" accept=".json">
+  <span id="loadStatus" class="status"></span>
+</section>
+
+<section class="panel">
+  <h2 class="section-title">Sort and Filter</h2>
+
+  <div id="filterBar" class="filter-bar"></div>
+
+  <div class="sort-row">
+    <label for="sortSelect">Sort By:</label>
+    <select id="sortSelect">
+      <option value="none">None</option>
+      <option value="title-asc">Title (A → Z)</option>
+      <option value="title-desc">Title (Z → A)</option>
+      <option value="id-asc">ID (ascending)</option>
+      <option value="id-desc">ID (descending)</option>
+      <option value="semester">Semester Offered</option>
+    </select>
+  </div>
+</section>
+
+<div id="mainLayout">
+  <div id="courseList" class="panel">
+    <div id="listContainer">No data loaded.</div>
+  </div>
+
+  <div id="courseDetails" class="panel">
+    <div id="detailsContainer">
+      <p>Select a course from the list to see details here.</p>
+    </div>
+  </div>
+</div>
+
+<div id="errorArea"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

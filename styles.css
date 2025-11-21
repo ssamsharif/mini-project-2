@@ -1,0 +1,79 @@
+body {
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.status {
+  margin-left: 10px;
+  color: #555;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.sort-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#mainLayout {
+  display: grid;
+  grid-template-columns: 800px 1fr;
+  gap: 20px;
+}
+
+/* Course list */
+#listContainer {
+  padding-top: 5px;
+}
+
+.course-entry {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  background: #fafafa;
+}
+
+.course-entry:hover {
+  background: #e8f7ff;
+}
+
+/* Details */
+#courseDetails {
+  min-height: 300px;
+}
+
+#courseDetails p {
+  margin: 6px 0;
+}
+
+#errorArea {
+  margin-top: 10px;
+  color: #b00020;
+  font-weight: bold;
+}
